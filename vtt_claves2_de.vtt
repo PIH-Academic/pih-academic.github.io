@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero-Schlüssel (nur wenn Sie Zotero nutzen)
+
+00:00:06.533 --> 00:00:12.133
+Öffnen Sie zotero.org/settings/keys mit Ihrem Zotero-Konto
+
+00:00:13.033 --> 00:00:18.133
+Klicken Sie auf „Create new private key“
+
+00:00:19.033 --> 00:00:24.133
+Geben Sie ihm einen Namen, zum Beispiel „PIH“
+
+00:00:25.033 --> 00:00:31.133
+Aktivieren Sie „Allow library access“ und „Allow write access“
+
+00:00:32.033 --> 00:00:37.133
+Klicken Sie auf „Save Key“ und kopieren Sie den angezeigten Schlüssel
+
+00:00:38.033 --> 00:00:43.633
+Fügen Sie ihn in Ihrer Tabelle im Menü PIH Academic bei der Zotero-Option ein
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley-Schlüssel (nur wenn Sie Mendeley nutzen; fortgeschritten)
+
+00:00:47.100 --> 00:00:53.200
+Öffnen Sie dev.mendeley.com mit Ihrem Mendeley-Konto und registrieren Sie eine neue Anwendung („My Apps“)
+
+00:00:54.100 --> 00:00:59.200
+Geben Sie ihr einen Namen, zum Beispiel „PIH“
+
+00:01:00.100 --> 00:01:07.200
+Öffnen Sie in Ihrer Tabelle Erweiterungen > Apps Script > Projekteinstellungen und kopieren Sie die „Skript-ID“ (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Geben Sie in Mendeley als Weiterleitungs-URL ein: https://script.google.com/macros/d/SCRIPT_ID/usercallback (SCRIPT_ID durch den kopierten Wert ersetzen)
+
+00:01:16.100 --> 00:01:23.200
+Speichern Sie die Anwendung und erzeugen Sie das Secret („Generate secret“). Kopieren Sie die Anwendungs-ID und das Secret
+
+00:01:24.100 --> 00:01:31.200
+Fügen Sie unter Apps Script > Projekteinstellungen > Skripteigenschaften MENDELEY_CLIENT_ID (die ID) und MENDELEY_CLIENT_SECRET (das Secret) hinzu
+
+00:01:31.900 --> 00:01:35.000 line:9
+Nutzen Sie danach die Mendeley-Option im Menü PIH Academic, um die Verbindung zu autorisieren

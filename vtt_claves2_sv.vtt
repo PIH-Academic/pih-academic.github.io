@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero-nyckel (bara om du använder Zotero)
+
+00:00:06.533 --> 00:00:12.133
+Gå till zotero.org/settings/keys med ditt Zotero-konto
+
+00:00:13.033 --> 00:00:18.133
+Klicka på ”Create new private key”
+
+00:00:19.033 --> 00:00:24.133
+Ge den ett namn, till exempel ”PIH”
+
+00:00:25.033 --> 00:00:31.133
+Bocka i ”Allow library access” och ”Allow write access”
+
+00:00:32.033 --> 00:00:37.133
+Klicka på ”Save Key” och kopiera nyckeln som visas
+
+00:00:38.033 --> 00:00:43.633
+Klistra in nyckeln i ditt kalkylark, menyn PIH Academic, vid Zotero-alternativet
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley-nycklar (bara om du använder Mendeley; avancerat)
+
+00:00:47.100 --> 00:00:53.200
+Gå till dev.mendeley.com med ditt Mendeley-konto och registrera en ny applikation (”My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+Ge den ett namn, till exempel ”PIH”
+
+00:01:00.100 --> 00:01:07.200
+Öppna Tillägg > Apps Script > Projektinställningar i ditt kalkylark och kopiera ”Skript-ID” (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+I Mendeley anger du som omdirigerings-URL: https://script.google.com/macros/d/SCRIPT_ID/usercallback (ersätt SCRIPT_ID med det kopierade värdet)
+
+00:01:16.100 --> 00:01:23.200
+Spara applikationen och skapa hemligheten (”Generate secret”). Kopiera applikations-ID:t och hemligheten
+
+00:01:24.100 --> 00:01:31.200
+Lägg till MENDELEY_CLIENT_ID (ID:t) och MENDELEY_CLIENT_SECRET (hemligheten) i Apps Script > Projektinställningar > Skriptegenskaper
+
+00:01:31.900 --> 00:01:35.000 line:9
+Använd sedan Mendeley-alternativet i menyn PIH Academic för att godkänna anslutningen

@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Khóa Zotero (chỉ khi bạn dùng Zotero)
+
+00:00:06.533 --> 00:00:12.133
+Truy cập zotero.org/settings/keys bằng tài khoản Zotero của bạn
+
+00:00:13.033 --> 00:00:18.133
+Nhấp “Create new private key”
+
+00:00:19.033 --> 00:00:24.133
+Đặt tên, ví dụ “PIH”
+
+00:00:25.033 --> 00:00:31.133
+Chọn “Allow library access” và “Allow write access”
+
+00:00:32.033 --> 00:00:37.133
+Nhấp “Save Key” và sao chép khóa hiển thị
+
+00:00:38.033 --> 00:00:43.633
+Trong bảng tính của bạn, menu PIH Academic, dán khóa vào tùy chọn Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Khóa Mendeley (chỉ khi bạn dùng Mendeley; nâng cao)
+
+00:00:47.100 --> 00:00:53.200
+Truy cập dev.mendeley.com bằng tài khoản Mendeley của bạn và đăng ký một ứng dụng mới (“My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+Đặt tên, ví dụ “PIH”
+
+00:01:00.100 --> 00:01:07.200
+Trong bảng tính, mở Tiện ích mở rộng > Apps Script > Cài đặt dự án và sao chép “ID tập lệnh” (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Trong Mendeley, nhập URL chuyển hướng là: https://script.google.com/macros/d/SCRIPT_ID/usercallback (thay SCRIPT_ID bằng giá trị bạn đã sao chép)
+
+00:01:16.100 --> 00:01:23.200
+Lưu ứng dụng và tạo bí mật (“Generate secret”). Sao chép ID ứng dụng và bí mật
+
+00:01:24.100 --> 00:01:31.200
+Trong Apps Script > Cài đặt dự án > Thuộc tính tập lệnh, thêm MENDELEY_CLIENT_ID (ID) và MENDELEY_CLIENT_SECRET (bí mật)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Sau đó dùng tùy chọn Mendeley trong menu PIH Academic để cho phép kết nối

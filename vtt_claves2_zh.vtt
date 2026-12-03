@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero 密钥（仅在使用 Zotero 时）
+
+00:00:06.533 --> 00:00:12.133
+用你的 Zotero 账号访问 zotero.org/settings/keys
+
+00:00:13.033 --> 00:00:18.133
+点击“Create new private key”
+
+00:00:19.033 --> 00:00:24.133
+给它起个名字，例如“PIH”
+
+00:00:25.033 --> 00:00:31.133
+勾选“Allow library access”和“Allow write access”
+
+00:00:32.033 --> 00:00:37.133
+点击“Save Key”并复制显示的密钥
+
+00:00:38.033 --> 00:00:43.633
+在你的表格里，PIH Academic 菜单中，将密钥粘贴到 Zotero 选项
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley 密钥（仅在使用 Mendeley 时；进阶）
+
+00:00:47.100 --> 00:00:53.200
+用你的 Mendeley 账号访问 dev.mendeley.com，注册一个新应用（“My Apps”）
+
+00:00:54.100 --> 00:00:59.200
+给它起个名字，例如“PIH”
+
+00:01:00.100 --> 00:01:07.200
+在你的表格中打开“扩展程序 > Apps Script > 项目设置”，复制“脚本 ID”（Script ID）
+
+00:01:08.100 --> 00:01:15.200
+在 Mendeley 中，将重定向 URL 填写为：https://script.google.com/macros/d/SCRIPT_ID/usercallback（将 SCRIPT_ID 替换为你复制的值）
+
+00:01:16.100 --> 00:01:23.200
+保存应用并生成密钥（“Generate secret”）。复制应用 ID 和密钥
+
+00:01:24.100 --> 00:01:31.200
+在 Apps Script > 项目设置 > 脚本属性中添加 MENDELEY_CLIENT_ID（应用 ID）和 MENDELEY_CLIENT_SECRET（密钥）
+
+00:01:31.900 --> 00:01:35.000 line:9
+然后使用 PIH Academic 菜单中的 Mendeley 选项授权连接

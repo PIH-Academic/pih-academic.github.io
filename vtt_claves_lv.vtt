@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Gemini atslēga (obligāta)
+
+00:00:06.267 --> 00:00:10.867
+Atveriet aistudio.google.com ar savu Google kontu
+
+00:00:11.767 --> 00:00:16.867
+Noklikšķiniet uz “Get API key” (augšā kreisajā pusē vai izvēlnē)
+
+00:00:17.767 --> 00:00:22.867
+Noklikšķiniet uz “Create API key” un izvēlieties projektu vai ļaujiet izveidot jaunu
+
+00:00:23.767 --> 00:00:28.867
+Nokopējiet atslēgu, kas sākas ar “A”
+
+00:00:29.767 --> 00:00:34.867
+Ielīmējiet to savas izklājlapas veidlapā “Iestatīt manu pētījumu”
+
+00:00:35.567 --> 00:00:37.667 line:9
+OpenAlex atslēga (obligāta)
+
+00:00:38.333 --> 00:00:43.433
+Atveriet openalex.org un noklikšķiniet uz “Sign in” vai “Sign up”, lai izveidotu bezmaksas kontu
+
+00:00:44.333 --> 00:00:49.433
+Atveriet savu profilu vai konta iestatījumus
+
+00:00:50.333 --> 00:00:55.433
+Atrodiet API atslēgas sadaļu (“API key”) un nokopējiet vērtību
+
+00:00:56.333 --> 00:01:01.433
+Ielīmējiet to veidlapā “Iestatīt manu pētījumu”

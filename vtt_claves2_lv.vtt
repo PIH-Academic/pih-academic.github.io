@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero atslēga (tikai ja izmantojat Zotero)
+
+00:00:06.533 --> 00:00:12.133
+Atveriet zotero.org/settings/keys ar savu Zotero kontu
+
+00:00:13.033 --> 00:00:18.133
+Noklikšķiniet uz “Create new private key”
+
+00:00:19.033 --> 00:00:24.133
+Piešķiriet tai nosaukumu, piemēram, “PIH”
+
+00:00:25.033 --> 00:00:31.133
+Atzīmējiet “Allow library access” un “Allow write access”
+
+00:00:32.033 --> 00:00:37.133
+Noklikšķiniet uz “Save Key” un nokopējiet parādīto atslēgu
+
+00:00:38.033 --> 00:00:43.633
+Savā izklājlapā izvēlnē PIH Academic ielīmējiet atslēgu pie Zotero opcijas
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley atslēgas (tikai ja izmantojat Mendeley; pieredzējušiem)
+
+00:00:47.100 --> 00:00:53.200
+Atveriet dev.mendeley.com ar savu Mendeley kontu un reģistrējiet jaunu lietotni (“My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+Piešķiriet tai nosaukumu, piemēram, “PIH”
+
+00:01:00.100 --> 00:01:07.200
+Savā izklājlapā atveriet Paplašinājumi > Apps Script > Projekta iestatījumi un nokopējiet “Skripta ID” (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Mendeley kā novirzīšanas URL ievadiet: https://script.google.com/macros/d/SCRIPT_ID/usercallback (aizstājiet SCRIPT_ID ar nokopēto vērtību)
+
+00:01:16.100 --> 00:01:23.200
+Saglabājiet lietotni un izveidojiet noslēpumu (“Generate secret”). Nokopējiet lietotnes ID un noslēpumu
+
+00:01:24.100 --> 00:01:31.200
+Apps Script > Projekta iestatījumi > Skripta rekvizīti pievienojiet MENDELEY_CLIENT_ID (ID) un MENDELEY_CLIENT_SECRET (noslēpums)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Pēc tam izvēlnē PIH Academic izmantojiet Mendeley opciju, lai autorizētu savienojumu

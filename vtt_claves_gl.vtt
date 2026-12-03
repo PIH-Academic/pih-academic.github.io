@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Clave de Gemini (obrigatoria)
+
+00:00:06.267 --> 00:00:10.867
+Entra en aistudio.google.com coa túa conta de Google
+
+00:00:11.767 --> 00:00:16.867
+Preme «Get API key» (arriba á esquerda ou no menú)
+
+00:00:17.767 --> 00:00:22.867
+Preme «Create API key» e escolle un proxecto, ou deixa que se cree un novo
+
+00:00:23.767 --> 00:00:28.867
+Copia a clave, que comeza por «A»
+
+00:00:29.767 --> 00:00:34.867
+Pégaa no formulario «Configurar a miña investigación» da túa folla
+
+00:00:35.567 --> 00:00:37.667 line:9
+Clave de OpenAlex (obrigatoria)
+
+00:00:38.333 --> 00:00:43.433
+Entra en openalex.org e preme «Sign in» ou «Sign up» para crear unha conta gratuíta
+
+00:00:44.333 --> 00:00:49.433
+Abre o teu perfil ou os axustes da conta
+
+00:00:50.333 --> 00:00:55.433
+Busca o apartado da clave de API («API key») e copia o valor
+
+00:00:56.333 --> 00:01:01.433
+Pégaa no formulario «Configurar a miña investigación»

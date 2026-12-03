@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Gemini key (required)
+
+00:00:06.267 --> 00:00:10.867
+Go to aistudio.google.com with your Google account
+
+00:00:11.767 --> 00:00:16.867
+Click “Get API key” (top left or in the menu)
+
+00:00:17.767 --> 00:00:22.867
+Click “Create API key” and choose a project, or let a new one be created
+
+00:00:23.767 --> 00:00:28.867
+Copy the key, which starts with “A”
+
+00:00:29.767 --> 00:00:34.867
+Paste it in the “Set up my research” form in your sheet
+
+00:00:35.567 --> 00:00:37.667 line:9
+OpenAlex key (required)
+
+00:00:38.333 --> 00:00:43.433
+Go to openalex.org and click “Sign in” or “Sign up” to create a free account
+
+00:00:44.333 --> 00:00:49.433
+Open your profile or account settings
+
+00:00:50.333 --> 00:00:55.433
+Find the API key section and copy the value
+
+00:00:56.333 --> 00:01:01.433
+Paste it in the “Set up my research” form

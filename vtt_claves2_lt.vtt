@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+„Zotero“ raktas (tik jei naudojate „Zotero“)
+
+00:00:06.533 --> 00:00:12.133
+Atidarykite zotero.org/settings/keys su savo „Zotero“ paskyra
+
+00:00:13.033 --> 00:00:18.133
+Spustelėkite „Create new private key“
+
+00:00:19.033 --> 00:00:24.133
+Suteikite jam pavadinimą, pavyzdžiui, „PIH“
+
+00:00:25.033 --> 00:00:31.133
+Pažymėkite „Allow library access“ ir „Allow write access“
+
+00:00:32.033 --> 00:00:37.133
+Spustelėkite „Save Key“ ir nukopijuokite parodytą raktą
+
+00:00:38.033 --> 00:00:43.633
+Savo lentelės meniu PIH Academic įklijuokite raktą prie „Zotero“ parinkties
+
+00:00:44.333 --> 00:00:46.433 line:9
+„Mendeley“ raktai (tik jei naudojate „Mendeley“; pažengusiems)
+
+00:00:47.100 --> 00:00:53.200
+Atidarykite dev.mendeley.com su savo „Mendeley“ paskyra ir užregistruokite naują programą („My Apps“)
+
+00:00:54.100 --> 00:00:59.200
+Suteikite jai pavadinimą, pavyzdžiui, „PIH“
+
+00:01:00.100 --> 00:01:07.200
+Savo lentelėje atidarykite Plėtiniai > Apps Script > Projekto nustatymai ir nukopijuokite „Scenarijaus ID“ (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+„Mendeley“ kaip nukreipimo URL įveskite: https://script.google.com/macros/d/SCRIPT_ID/usercallback (SCRIPT_ID pakeiskite nukopijuota reikšme)
+
+00:01:16.100 --> 00:01:23.200
+Išsaugokite programą ir sugeneruokite paslaptį („Generate secret“). Nukopijuokite programos ID ir paslaptį
+
+00:01:24.100 --> 00:01:31.200
+Apps Script > Projekto nustatymai > Scenarijaus ypatybės pridėkite MENDELEY_CLIENT_ID (ID) ir MENDELEY_CLIENT_SECRET (paslaptis)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Tada meniu PIH Academic naudokite „Mendeley“ parinktį ryšiui autorizuoti

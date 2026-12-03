@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Maɓallin Zotero (idan kana amfani da Zotero kawai)
+
+00:00:06.533 --> 00:00:12.133
+Je zuwa zotero.org/settings/keys da asusunka na Zotero
+
+00:00:13.033 --> 00:00:18.133
+Danna «Create new private key»
+
+00:00:19.033 --> 00:00:24.133
+Ba shi suna, misali «PIH»
+
+00:00:25.033 --> 00:00:31.133
+Yi alama a «Allow library access» da «Allow write access»
+
+00:00:32.033 --> 00:00:37.133
+Danna «Save Key» ka kwafi maɓallin da ya bayyana
+
+00:00:38.033 --> 00:00:43.633
+A takardarka, menu na PIH Academic, manna maɓallin a zaɓin Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Maɓallan Mendeley (idan kana amfani da Mendeley kawai; mataki na gaba)
+
+00:00:47.100 --> 00:00:53.200
+Je zuwa dev.mendeley.com da asusunka na Mendeley ka yi rajistar sabuwar manhaja («My Apps»)
+
+00:00:54.100 --> 00:00:59.200
+Ba ta suna, misali «PIH»
+
+00:01:00.100 --> 00:01:07.200
+A takardarka, buɗe Extensions > Apps Script > Saitunan aiki ka kwafi «Lambar rubutun» (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+A Mendeley, a matsayin URL na tura wani wuri rubuta: https://script.google.com/macros/d/SCRIPT_ID/usercallback (maye gurbin SCRIPT_ID da darajar da ka kwafa)
+
+00:01:16.100 --> 00:01:23.200
+Ajiye manhajar ka ƙirƙiri sirri («Generate secret»). Kwafi lambar manhajar da sirrin
+
+00:01:24.100 --> 00:01:31.200
+A Apps Script > Saitunan aiki > Kaddarorin rubutu, ƙara MENDELEY_CLIENT_ID (lambar) da MENDELEY_CLIENT_SECRET (sirrin)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Sannan yi amfani da zaɓin Mendeley a menu na PIH Academic don ba da izinin haɗin

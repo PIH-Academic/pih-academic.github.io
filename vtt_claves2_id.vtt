@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Kunci Zotero (hanya jika Anda memakai Zotero)
+
+00:00:06.533 --> 00:00:12.133
+Buka zotero.org/settings/keys dengan akun Zotero Anda
+
+00:00:13.033 --> 00:00:18.133
+Klik “Create new private key”
+
+00:00:19.033 --> 00:00:24.133
+Beri nama, misalnya “PIH”
+
+00:00:25.033 --> 00:00:31.133
+Centang “Allow library access” dan “Allow write access”
+
+00:00:32.033 --> 00:00:37.133
+Klik “Save Key” dan salin kunci yang ditampilkan
+
+00:00:38.033 --> 00:00:43.633
+Di lembar Anda, menu PIH Academic, tempelkan kunci pada opsi Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Kunci Mendeley (hanya jika Anda memakai Mendeley; tingkat lanjut)
+
+00:00:47.100 --> 00:00:53.200
+Buka dev.mendeley.com dengan akun Mendeley Anda dan daftarkan aplikasi baru (“My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+Beri nama, misalnya “PIH”
+
+00:01:00.100 --> 00:01:07.200
+Di lembar Anda, buka Ekstensi > Apps Script > Setelan proyek dan salin “ID skrip” (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Di Mendeley, masukkan sebagai URL pengalihan: https://script.google.com/macros/d/SCRIPT_ID/usercallback (ganti SCRIPT_ID dengan nilai yang Anda salin)
+
+00:01:16.100 --> 00:01:23.200
+Simpan aplikasi dan buat rahasia (“Generate secret”). Salin ID aplikasi dan rahasianya
+
+00:01:24.100 --> 00:01:31.200
+Di Apps Script > Setelan proyek > Properti skrip, tambahkan MENDELEY_CLIENT_ID (ID) dan MENDELEY_CLIENT_SECRET (rahasia)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Lalu gunakan opsi Mendeley di menu PIH Academic untuk mengotorisasi koneksi

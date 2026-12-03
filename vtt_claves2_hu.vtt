@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero-kulcs (csak ha Zoterót használ)
+
+00:00:06.533 --> 00:00:12.133
+Nyissa meg a(z) zotero.org/settings/keys oldalt a Zotero-fiókjával
+
+00:00:13.033 --> 00:00:18.133
+Kattintson a „Create new private key” gombra
+
+00:00:19.033 --> 00:00:24.133
+Adjon neki nevet, például „PIH”
+
+00:00:25.033 --> 00:00:31.133
+Jelölje be az „Allow library access” és az „Allow write access” lehetőséget
+
+00:00:32.033 --> 00:00:37.133
+Kattintson a „Save Key” gombra, és másolja ki a megjelenő kulcsot
+
+00:00:38.033 --> 00:00:43.633
+A táblázatában, a PIH Academic menüben illessze be a kulcsot a Zotero lehetőségnél
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley-kulcsok (csak ha Mendeleyt használ; haladó)
+
+00:00:47.100 --> 00:00:53.200
+Nyissa meg a(z) dev.mendeley.com oldalt a Mendeley-fiókjával, és regisztráljon egy új alkalmazást („My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+Adjon neki nevet, például „PIH”
+
+00:01:00.100 --> 00:01:07.200
+A táblázatában nyissa meg a Bővítmények > Apps Script > Projektbeállítások részt, és másolja ki a „Szkriptazonosítót” (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+A Mendeleyben átirányítási URL-ként adja meg: https://script.google.com/macros/d/SCRIPT_ID/usercallback (a SCRIPT_ID helyére a kimásolt értéket írja)
+
+00:01:16.100 --> 00:01:23.200
+Mentse az alkalmazást, és hozza létre a titkot („Generate secret”). Másolja ki az alkalmazásazonosítót és a titkot
+
+00:01:24.100 --> 00:01:31.200
+Az Apps Script > Projektbeállítások > Szkripttulajdonságok alatt adja hozzá a(z) MENDELEY_CLIENT_ID (azonosító) és MENDELEY_CLIENT_SECRET (titok) értékeket
+
+00:01:31.900 --> 00:01:35.000 line:9
+Ezután a PIH Academic menü Mendeley lehetőségével engedélyezze a kapcsolatot

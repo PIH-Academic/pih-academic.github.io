@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Klíč Zotero (jen pokud používáte Zotero)
+
+00:00:06.533 --> 00:00:12.133
+Přejděte na zotero.org/settings/keys se svým účtem Zotero
+
+00:00:13.033 --> 00:00:18.133
+Klikněte na „Create new private key“
+
+00:00:19.033 --> 00:00:24.133
+Pojmenujte jej, například „PIH“
+
+00:00:25.033 --> 00:00:31.133
+Zaškrtněte „Allow library access“ a „Allow write access“
+
+00:00:32.033 --> 00:00:37.133
+Klikněte na „Save Key“ a zkopírujte zobrazený klíč
+
+00:00:38.033 --> 00:00:43.633
+V tabulce vložte klíč v nabídce PIH Academic u volby Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Klíče Mendeley (jen pokud používáte Mendeley; pokročilé)
+
+00:00:47.100 --> 00:00:53.200
+Přejděte na dev.mendeley.com se svým účtem Mendeley a zaregistrujte novou aplikaci („My Apps“)
+
+00:00:54.100 --> 00:00:59.200
+Pojmenujte ji, například „PIH“
+
+00:01:00.100 --> 00:01:07.200
+V tabulce otevřete Rozšíření > Apps Script > Nastavení projektu a zkopírujte „ID skriptu“ (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+V Mendeley zadejte jako adresu přesměrování: https://script.google.com/macros/d/SCRIPT_ID/usercallback (nahraďte SCRIPT_ID zkopírovanou hodnotou)
+
+00:01:16.100 --> 00:01:23.200
+Aplikaci uložte a vygenerujte tajný klíč („Generate secret“). Zkopírujte ID aplikace a tajný klíč
+
+00:01:24.100 --> 00:01:31.200
+V Apps Script > Nastavení projektu > Vlastnosti skriptu přidejte MENDELEY_CLIENT_ID (ID) a MENDELEY_CLIENT_SECRET (tajný klíč)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Poté použijte volbu Mendeley v nabídce PIH Academic k autorizaci připojení

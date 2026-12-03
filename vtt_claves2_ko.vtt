@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero 키(Zotero를 쓰는 경우만)
+
+00:00:06.533 --> 00:00:12.133
+Zotero 계정으로 zotero.org/settings/keys에 접속합니다
+
+00:00:13.033 --> 00:00:18.133
+“Create new private key”를 클릭합니다
+
+00:00:19.033 --> 00:00:24.133
+이름을 붙입니다(예: “PIH”)
+
+00:00:25.033 --> 00:00:31.133
+“Allow library access”와 “Allow write access”를 체크합니다
+
+00:00:32.033 --> 00:00:37.133
+“Save Key”를 클릭하고 표시된 키를 복사합니다
+
+00:00:38.033 --> 00:00:43.633
+시트의 PIH Academic 메뉴에서 Zotero 옵션에 키를 붙여 넣습니다
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley 키(Mendeley를 쓰는 경우만, 고급)
+
+00:00:47.100 --> 00:00:53.200
+Mendeley 계정으로 dev.mendeley.com에 접속하여 새 애플리케이션을 등록합니다(“My Apps”)
+
+00:00:54.100 --> 00:00:59.200
+이름을 붙입니다(예: “PIH”)
+
+00:01:00.100 --> 00:01:07.200
+시트에서 확장 프로그램 > Apps Script > 프로젝트 설정을 열고 “스크립트 ID”(Script ID)를 복사합니다
+
+00:01:08.100 --> 00:01:15.200
+Mendeley에서 리디렉션 URL로 다음을 입력합니다: https://script.google.com/macros/d/SCRIPT_ID/usercallback (SCRIPT_ID를 복사한 값으로 바꾸세요)
+
+00:01:16.100 --> 00:01:23.200
+애플리케이션을 저장하고 시크릿을 생성합니다(“Generate secret”). 애플리케이션 ID와 시크릿을 복사합니다
+
+00:01:24.100 --> 00:01:31.200
+Apps Script > 프로젝트 설정 > 스크립트 속성에서 MENDELEY_CLIENT_ID(ID)와 MENDELEY_CLIENT_SECRET(시크릿)를 추가합니다
+
+00:01:31.900 --> 00:01:35.000 line:9
+그다음 PIH Academic 메뉴의 Mendeley 옵션으로 연결을 승인합니다

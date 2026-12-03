@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Kunci Gemini (wajib)
+
+00:00:06.267 --> 00:00:10.867
+Buka aistudio.google.com dengan akun Google Anda
+
+00:00:11.767 --> 00:00:16.867
+Klik “Get API key” (kiri atas atau di menu)
+
+00:00:17.767 --> 00:00:22.867
+Klik “Create API key” dan pilih proyek, atau biarkan proyek baru dibuat
+
+00:00:23.767 --> 00:00:28.867
+Salin kunci yang diawali “A”
+
+00:00:29.767 --> 00:00:34.867
+Tempelkan ke formulir “Atur penelitian saya” di lembar Anda
+
+00:00:35.567 --> 00:00:37.667 line:9
+Kunci OpenAlex (wajib)
+
+00:00:38.333 --> 00:00:43.433
+Buka openalex.org dan klik “Sign in” atau “Sign up” untuk membuat akun gratis
+
+00:00:44.333 --> 00:00:49.433
+Buka profil atau pengaturan akun Anda
+
+00:00:50.333 --> 00:00:55.433
+Temukan bagian kunci API (“API key”) dan salin nilainya
+
+00:00:56.333 --> 00:01:01.433
+Tempelkan ke formulir “Atur penelitian saya”

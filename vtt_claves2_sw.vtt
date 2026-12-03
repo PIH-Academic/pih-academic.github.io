@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Ufunguo wa Zotero (ikiwa unatumia Zotero tu)
+
+00:00:06.533 --> 00:00:12.133
+Nenda zotero.org/settings/keys ukitumia akaunti yako ya Zotero
+
+00:00:13.033 --> 00:00:18.133
+Bofya «Create new private key»
+
+00:00:19.033 --> 00:00:24.133
+Upe jina, kwa mfano «PIH»
+
+00:00:25.033 --> 00:00:31.133
+Tia alama «Allow library access» na «Allow write access»
+
+00:00:32.033 --> 00:00:37.133
+Bofya «Save Key» na unakili ufunguo unaoonyeshwa
+
+00:00:38.033 --> 00:00:43.633
+Kwenye lahajedwali yako, menyu ya PIH Academic, bandika ufunguo kwenye chaguo la Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Funguo za Mendeley (ikiwa unatumia Mendeley tu; kiwango cha juu)
+
+00:00:47.100 --> 00:00:53.200
+Nenda dev.mendeley.com ukitumia akaunti yako ya Mendeley na usajili programu mpya («My Apps»)
+
+00:00:54.100 --> 00:00:59.200
+Ipe jina, kwa mfano «PIH»
+
+00:01:00.100 --> 00:01:07.200
+Kwenye lahajedwali yako, fungua Viendelezi > Apps Script > Mipangilio ya mradi na unakili «Kitambulisho cha hati» (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Kwenye Mendeley, kama URL ya kuelekeza upya andika: https://script.google.com/macros/d/SCRIPT_ID/usercallback (badilisha SCRIPT_ID na thamani uliyonakili)
+
+00:01:16.100 --> 00:01:23.200
+Hifadhi programu na utengeneze siri («Generate secret»). Nakili kitambulisho cha programu na siri
+
+00:01:24.100 --> 00:01:31.200
+Kwenye Apps Script > Mipangilio ya mradi > Sifa za hati, ongeza MENDELEY_CLIENT_ID (kitambulisho) na MENDELEY_CLIENT_SECRET (siri)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Kisha tumia chaguo la Mendeley kwenye menyu ya PIH Academic ili kuidhinisha muunganisho

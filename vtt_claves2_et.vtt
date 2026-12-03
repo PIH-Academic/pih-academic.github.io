@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero võti (ainult kui kasutad Zoterot)
+
+00:00:06.533 --> 00:00:12.133
+Ava zotero.org/settings/keys oma Zotero kontoga
+
+00:00:13.033 --> 00:00:18.133
+Klõpsa „Create new private key“
+
+00:00:19.033 --> 00:00:24.133
+Anna sellele nimi, näiteks „PIH“
+
+00:00:25.033 --> 00:00:31.133
+Märgi „Allow library access“ ja „Allow write access“
+
+00:00:32.033 --> 00:00:37.133
+Klõpsa „Save Key“ ja kopeeri kuvatud võti
+
+00:00:38.033 --> 00:00:43.633
+Kleebi võti oma tabelis menüüs PIH Academic Zotero valiku juurde
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley võtmed (ainult kui kasutad Mendeleyt; edasijõudnutele)
+
+00:00:47.100 --> 00:00:53.200
+Ava dev.mendeley.com oma Mendeley kontoga ja registreeri uus rakendus („My Apps“)
+
+00:00:54.100 --> 00:00:59.200
+Anna sellele nimi, näiteks „PIH“
+
+00:01:00.100 --> 00:01:07.200
+Ava oma tabelis Laiendused > Apps Script > Projekti sätted ja kopeeri „Skripti ID“ (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+Sisesta Mendeleys ümbersuunamise URL-ina: https://script.google.com/macros/d/SCRIPT_ID/usercallback (asenda SCRIPT_ID kopeeritud väärtusega)
+
+00:01:16.100 --> 00:01:23.200
+Salvesta rakendus ja loo saladus („Generate secret“). Kopeeri rakenduse ID ja saladus
+
+00:01:24.100 --> 00:01:31.200
+Lisa Apps Script > Projekti sätted > Skripti atribuudid alla MENDELEY_CLIENT_ID (ID) ja MENDELEY_CLIENT_SECRET (saladus)
+
+00:01:31.900 --> 00:01:35.000 line:9
+Kasuta seejärel menüü PIH Academic Mendeley valikut ühenduse volitamiseks

@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Ključ Gemini (obvezen)
+
+00:00:06.267 --> 00:00:10.867
+Odprite aistudio.google.com s svojim računom Google
+
+00:00:11.767 --> 00:00:16.867
+Kliknite »Get API key« (zgoraj levo ali v meniju)
+
+00:00:17.767 --> 00:00:22.867
+Kliknite »Create API key« in izberite projekt ali pustite, da se ustvari nov
+
+00:00:23.767 --> 00:00:28.867
+Kopirajte ključ, ki se začne z »A«
+
+00:00:29.767 --> 00:00:34.867
+Prilepite ga v obrazec »Nastavi mojo raziskavo« v svoji preglednici
+
+00:00:35.567 --> 00:00:37.667 line:9
+Ključ OpenAlex (obvezen)
+
+00:00:38.333 --> 00:00:43.433
+Odprite openalex.org in kliknite »Sign in« ali »Sign up«, da ustvarite brezplačen račun
+
+00:00:44.333 --> 00:00:49.433
+Odprite svoj profil ali nastavitve računa
+
+00:00:50.333 --> 00:00:55.433
+Poiščite razdelek s ključem API (»API key«) in kopirajte vrednost
+
+00:00:56.333 --> 00:01:01.433
+Prilepite ga v obrazec »Nastavi mojo raziskavo«

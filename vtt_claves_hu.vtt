@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Gemini-kulcs (kötelező)
+
+00:00:06.267 --> 00:00:10.867
+Nyissa meg a(z) aistudio.google.com oldalt a Google-fiókjával
+
+00:00:11.767 --> 00:00:16.867
+Kattintson a „Get API key” gombra (balra fent vagy a menüben)
+
+00:00:17.767 --> 00:00:22.867
+Kattintson a „Create API key” gombra, és válasszon projektet, vagy hagyja, hogy újat hozzanak létre
+
+00:00:23.767 --> 00:00:28.867
+Másolja ki a kulcsot, amely „A”-val kezdődik
+
+00:00:29.767 --> 00:00:34.867
+Illessze be a táblázata „Kutatásom beállítása” űrlapjába
+
+00:00:35.567 --> 00:00:37.667 line:9
+OpenAlex-kulcs (kötelező)
+
+00:00:38.333 --> 00:00:43.433
+Nyissa meg a(z) openalex.org oldalt, és kattintson a „Sign in” vagy „Sign up” gombra ingyenes fiók létrehozásához
+
+00:00:44.333 --> 00:00:49.433
+Nyissa meg a profilját vagy a fiókbeállításokat
+
+00:00:50.333 --> 00:00:55.433
+Keresse meg az API-kulcs részt („API key”), és másolja ki az értéket
+
+00:00:56.333 --> 00:01:01.433
+Illessze be a „Kutatásom beállítása” űrlapba

@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Zotero anahtarı (yalnızca Zotero kullanıyorsanız)
+
+00:00:06.533 --> 00:00:12.133
+Zotero hesabınızla zotero.org/settings/keys adresine gidin
+
+00:00:13.033 --> 00:00:18.133
+«Create new private key» düğmesine tıklayın
+
+00:00:19.033 --> 00:00:24.133
+Ona bir ad verin, örneğin «PIH»
+
+00:00:25.033 --> 00:00:31.133
+«Allow library access» ve «Allow write access» seçeneklerini işaretleyin
+
+00:00:32.033 --> 00:00:37.133
+«Save Key» düğmesine tıklayın ve görünen anahtarı kopyalayın
+
+00:00:38.033 --> 00:00:43.633
+E-tablonuzda PIH Academic menüsünde, Zotero seçeneğine anahtarı yapıştırın
+
+00:00:44.333 --> 00:00:46.433 line:9
+Mendeley anahtarları (yalnızca Mendeley kullanıyorsanız; ileri düzey)
+
+00:00:47.100 --> 00:00:53.200
+Mendeley hesabınızla dev.mendeley.com adresine gidin ve yeni bir uygulama kaydedin («My Apps»)
+
+00:00:54.100 --> 00:00:59.200
+Ona bir ad verin, örneğin «PIH»
+
+00:01:00.100 --> 00:01:07.200
+E-tablonuzda Uzantılar > Apps Script > Proje ayarları bölümünü açın ve «Komut dosyası kimliğini» (Script ID) kopyalayın
+
+00:01:08.100 --> 00:01:15.200
+Mendeley'de yönlendirme URL'si olarak şunu girin: https://script.google.com/macros/d/SCRIPT_ID/usercallback (SCRIPT_ID yerine kopyaladığınız değeri yazın)
+
+00:01:16.100 --> 00:01:23.200
+Uygulamayı kaydedin ve gizli anahtarı oluşturun («Generate secret»). Uygulama kimliğini ve gizli anahtarı kopyalayın
+
+00:01:24.100 --> 00:01:31.200
+Apps Script > Proje ayarları > Komut dosyası özellikleri bölümüne MENDELEY_CLIENT_ID (kimlik) ve MENDELEY_CLIENT_SECRET (gizli anahtar) ekleyin
+
+00:01:31.900 --> 00:01:35.000 line:9
+Ardından bağlantıyı yetkilendirmek için PIH Academic menüsündeki Mendeley seçeneğini kullanın

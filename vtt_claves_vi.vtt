@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Khóa Gemini (bắt buộc)
+
+00:00:06.267 --> 00:00:10.867
+Truy cập aistudio.google.com bằng tài khoản Google của bạn
+
+00:00:11.767 --> 00:00:16.867
+Nhấp “Get API key” (góc trên bên trái hoặc trong menu)
+
+00:00:17.767 --> 00:00:22.867
+Nhấp “Create API key” và chọn một dự án, hoặc để hệ thống tạo dự án mới
+
+00:00:23.767 --> 00:00:28.867
+Sao chép khóa, bắt đầu bằng “A”
+
+00:00:29.767 --> 00:00:34.867
+Dán vào biểu mẫu “Thiết lập nghiên cứu của tôi” trong bảng tính của bạn
+
+00:00:35.567 --> 00:00:37.667 line:9
+Khóa OpenAlex (bắt buộc)
+
+00:00:38.333 --> 00:00:43.433
+Truy cập openalex.org và nhấp “Sign in” hoặc “Sign up” để tạo tài khoản miễn phí
+
+00:00:44.333 --> 00:00:49.433
+Mở hồ sơ hoặc cài đặt tài khoản của bạn
+
+00:00:50.333 --> 00:00:55.433
+Tìm mục khóa API (“API key”) và sao chép giá trị
+
+00:00:56.333 --> 00:01:01.433
+Dán vào biểu mẫu “Thiết lập nghiên cứu của tôi”

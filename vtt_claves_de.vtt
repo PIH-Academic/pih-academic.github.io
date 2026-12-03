@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Gemini-Schlüssel (erforderlich)
+
+00:00:06.267 --> 00:00:10.867
+Öffnen Sie aistudio.google.com mit Ihrem Google-Konto
+
+00:00:11.767 --> 00:00:16.867
+Klicken Sie auf „Get API key“ (oben links oder im Menü)
+
+00:00:17.767 --> 00:00:22.867
+Klicken Sie auf „Create API key“ und wählen Sie ein Projekt oder lassen Sie ein neues anlegen
+
+00:00:23.767 --> 00:00:28.867
+Kopieren Sie den Schlüssel, der mit „A“ beginnt
+
+00:00:29.767 --> 00:00:34.867
+Fügen Sie ihn im Formular „Meine Forschung einrichten“ Ihrer Tabelle ein
+
+00:00:35.567 --> 00:00:37.667 line:9
+OpenAlex-Schlüssel (erforderlich)
+
+00:00:38.333 --> 00:00:43.433
+Öffnen Sie openalex.org und klicken Sie auf „Sign in“ oder „Sign up“, um ein kostenloses Konto anzulegen
+
+00:00:44.333 --> 00:00:49.433
+Öffnen Sie Ihr Profil oder die Kontoeinstellungen
+
+00:00:50.333 --> 00:00:55.433
+Suchen Sie den Bereich des API-Schlüssels („API key“) und kopieren Sie den Wert
+
+00:00:56.333 --> 00:01:01.433
+Fügen Sie ihn im Formular „Meine Forschung einrichten“ ein

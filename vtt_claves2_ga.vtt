@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Eochair Zotero (mura n-úsáideann tú Zotero ní gá)
+
+00:00:06.533 --> 00:00:12.133
+Téigh go zotero.org/settings/keys le do chuntas Zotero
+
+00:00:13.033 --> 00:00:18.133
+Cliceáil «Create new private key»
+
+00:00:19.033 --> 00:00:24.133
+Tabhair ainm di, mar shampla «PIH»
+
+00:00:25.033 --> 00:00:31.133
+Marcáil «Allow library access» agus «Allow write access»
+
+00:00:32.033 --> 00:00:37.133
+Cliceáil «Save Key» agus cóipeáil an eochair a thaispeántar
+
+00:00:38.033 --> 00:00:43.633
+I do bhileog, sa roghchlár PIH Academic, greamaigh an eochair ag an rogha Zotero
+
+00:00:44.333 --> 00:00:46.433 line:9
+Eochracha Mendeley (mura n-úsáideann tú Mendeley ní gá; ardleibhéal)
+
+00:00:47.100 --> 00:00:53.200
+Téigh go dev.mendeley.com le do chuntas Mendeley agus cláraigh feidhmchlár nua («My Apps»)
+
+00:00:54.100 --> 00:00:59.200
+Tabhair ainm dó, mar shampla «PIH»
+
+00:01:00.100 --> 00:01:07.200
+I do bhileog, oscail Extensions > Apps Script > Socruithe tionscadail agus cóipeáil an «ID scripte» (Script ID)
+
+00:01:08.100 --> 00:01:15.200
+I Mendeley, mar URL athsheolta cuir isteach: https://script.google.com/macros/d/SCRIPT_ID/usercallback (cuir an luach cóipeáilte in ionad SCRIPT_ID)
+
+00:01:16.100 --> 00:01:23.200
+Sábháil an feidhmchlár agus gin an rún («Generate secret»). Cóipeáil ID an fheidhmchláir agus an rún
+
+00:01:24.100 --> 00:01:31.200
+In Apps Script > Socruithe tionscadail > Airíonna scripte, cuir MENDELEY_CLIENT_ID (an ID) agus MENDELEY_CLIENT_SECRET (an rún) leis
+
+00:01:31.900 --> 00:01:35.000 line:9
+Ansin úsáid rogha Mendeley sa roghchlár PIH Academic chun an nasc a údarú

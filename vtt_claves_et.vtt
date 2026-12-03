@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:03.767 --> 00:00:05.867 line:9
+Gemini võti (kohustuslik)
+
+00:00:06.267 --> 00:00:10.867
+Ava aistudio.google.com oma Google'i kontoga
+
+00:00:11.767 --> 00:00:16.867
+Klõpsa „Get API key“ (üleval vasakul või menüüs)
+
+00:00:17.767 --> 00:00:22.867
+Klõpsa „Create API key“ ja vali projekt või lase luua uus
+
+00:00:23.767 --> 00:00:28.867
+Kopeeri võti, mis algab „A“
+
+00:00:29.767 --> 00:00:34.867
+Kleebi see oma tabeli vormi „Seadista minu uurimistöö“
+
+00:00:35.567 --> 00:00:37.667 line:9
+OpenAlex võti (kohustuslik)
+
+00:00:38.333 --> 00:00:43.433
+Ava openalex.org ja klõpsa „Sign in“ või „Sign up“, et luua tasuta konto
+
+00:00:44.333 --> 00:00:49.433
+Ava oma profiil või konto sätted
+
+00:00:50.333 --> 00:00:55.433
+Leia API võtme jaotis („API key“) ja kopeeri väärtus
+
+00:00:56.333 --> 00:01:01.433
+Kleebi see vormi „Seadista minu uurimistöö“

@@ -7,7 +7,7 @@ authors:
   - family-names: "Fernández Rivas"
     given-names: "Alejandro"
 doi: "10.5281/zenodo.24635388"
-version: 1.0.1
+version: 1.0.2
 date-released: "2026-12-03"
 license: AGPL-3.0-only
 url: "https://pih-academic.github.io/"
